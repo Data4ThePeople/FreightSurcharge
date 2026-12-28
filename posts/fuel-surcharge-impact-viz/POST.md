@@ -1,12 +1,12 @@
 ---
-title: "Diesel Fuel Surcharge Calculator: How Diesel Prices Reach Freight Bills and the CPI"
+title: Diesel Fuel Surcharge Calculator: How Diesel Prices Reach Freight Bills and the CPI
 subtitle: A free calculator that follows the weekly diesel price through truckload, LTL and rail fuel surcharges, the freight bill, store prices and the Consumer Price Index, with every step of the method shown.
 slug: fuel-surcharge-impact-viz
 date: 2026-09-23
 time: 20:30:00-04:00
 section: Visualization
-hero: images/fuel-surcharge-impact-viz-hero-1680x1080.png
-hero_alt: A dark card titled Diesel to Fuel Surcharge, showing what $6.53 diesel, the week of September 21, 2026, does against $3.75 a year earlier. Fuel surcharge is 26.0% of a truckload bill, 26.0% of an LTL bill and 20.2% of a rail bill. Below: freight bill up 15.1%, retailer cost of goods up 1.07%, store prices for goods up 0.7% to 1.1%, and the CPI up to 0.44 points through freight. A chart tracks the surcharge share since 2006, with rings for what carriers reported. Built by Data 4 The People.
+hero: images/v2/fuel-surcharge-impact-viz-hero-1680x1080.png
+hero_alt: Words: How diesel prices reach freight bills. Fuel surcharge share of the bill, 2006 to 2026. Beside them, a line chart of the calculated fuel surcharge share for truckload in blue, less than truckload in orange and rail in black. The lines rise and fall together, with peaks in 2008, 2022 and 2026. In the latest week truckload and less than truckload are both at 26.0%, their highest in the chart. Data 4 The People.
 meta_title: Diesel Fuel Surcharge Calculator: Freight Costs and CPI
 description: Free fuel surcharge calculator: how the weekly EIA diesel price sets truckload, LTL and rail surcharges, and what it adds to freight bills and the CPI.
 keywords: fuel surcharge calculator, diesel fuel surcharge, how to calculate a fuel surcharge, LTL fuel surcharge, rail fuel surcharge, diesel prices and inflation, freight cost calculator, EIA diesel price
@@ -27,14 +27,17 @@ app_category: EducationalApplication
 app_description: Free calculator showing how the weekly EIA diesel price sets truckload, LTL and rail fuel surcharges, and what those surcharges add to freight bills, store prices and the Consumer Price Index.
 app_features: Set any diesel price from $1 to $10|Fuel surcharge share of the freight bill for truckload, LTL and rail|Change in the total freight bill from any starting price|Effect on retailer costs, store prices and the CPI|Weekly history since 2006 against what carriers reported|Published carrier tariffs for comparison|Free to embed
 drop_cap: false
-heading_spacer: 20px
-caption_spacer: 20px
+heading_spacer: none
+caption_spacer: none
 dividers: false
+prismic_id: arRqRhEAACkAL88K
+updated: 2026-09-23
+keep_schema: true
 ---
 
 # Diesel Fuel Surcharge Calculator: How Diesel Prices Reach Freight Bills and the CPI
 
-<iframe src="https://data4thepeople.github.io/FreightSurcharge/dist/index.html?v=20260923b#embed=1" width="100%" height="780" loading="lazy" style="border:0" title="Diesel to Fuel Surcharge: fuel surcharge and price calculator"></iframe>
+<iframe src="https://data4thepeople.github.io/FreightSurcharge/dist/index.html?v=20260923#embed=1" width="100%" height="780" loading="lazy" style="border:0" title="Diesel to Fuel Surcharge: fuel surcharge and price calculator"></iframe>
 
 ::: spacer 40px
 
@@ -42,9 +45,11 @@ dividers: false
 **[Open the full calculator](https://data4thepeople.github.io/FreightSurcharge/dist/index.html)** **for the history chart, the tables, a choice of starting price, and the published tariffs side by side.**
 :::
 
+::: spacer 20px
+
 ## Purpose
 
-::: spacer
+::: spacer 20px
 
 Most freight moving under contract in the United States carries a fuel surcharge that moves with one number: the weekly average diesel price published by the U.S. Energy Information Administration (EIA). Norfolk Southern, for example, says about 95% of its revenue is covered by contracts with negotiated fuel surcharges. Freight booked on the spot market is usually quoted as one all-in price, with fuel already inside it. When that number rises, shippers pay more to move goods, and some of that cost can reach the prices people pay in stores.
 
@@ -52,9 +57,11 @@ The calculator is free, needs no sign-in, and runs on public data from the EIA, 
 
 The CPI number is likely of most interest to investors and anyone watching the inflation data. If what you want to know is what this does to your own costs, look at store prices for goods instead. That number says how much more you would pay for the things you buy, if the whole freight increase reaches the shelf. At the September 21, 2026 price, it is 0.7% to 1.1% higher than a year earlier: about 70 cents to $1.10 on a $100 basket of goods.
 
+::: spacer 20px
+
 ## Using the calculator
 
-::: spacer
+::: spacer 20px
 
 The summary above has one control: drag the slider to set the diesel price. Everything else is compared with the same week a year earlier. The full calculator, linked above, adds:
 
@@ -64,12 +71,16 @@ The summary above has one control: drag the slider to set the diesel price. Ever
 
 The calculator is free to use and free to embed. Add #embed=1 to the end of the full calculator's address for the 780-pixel summary shown here.
 
+::: spacer 20px
+
 ### How to read it
 
 - **Freight bill** combines truck and rail, weighted by how much each moves the goods consumers buy.
 - **Retailer cost of goods** and **store prices for goods** show how much of the freight change could reach those prices if it is all passed along. Store prices are a range; the "How we built it" section explains why.
 - **CPI, through freight** is how much the Consumer Price Index could rise from freight costs alone, if the whole change is passed along. It is labeled "up to" for that reason.
 - **The rings** on the history chart are what large public carriers reported in their financial filings. The lines are what the calculator's formulas give for each week.
+
+::: spacer 20px
 
 ### What it shows right now
 
@@ -86,15 +97,19 @@ With nothing else changing, that increase would raise:
 
 At $6.529, fuel surcharge makes up 26.0% of a truckload bill, 26.0% of an LTL bill and, once the two-month lag passes, 20.2% of a rail bill.
 
+::: spacer 20px
+
 ## What this page is
 
-::: spacer
+::: spacer 20px
 
 Every chart we publish should be something you can check, question and rebuild yourself. This page documents how we built the calculator: where the data comes from, every step we took, and the judgment calls we made. The code, the data and the built files are in a public repository, linked at the end. If you follow energy costs, we track the price of moving crude oil the same way, in [supertanker rates](https://www.data4thepeople.com/p/supertanker-rates).
 
+::: spacer 20px
+
 ## The data sources
 
-::: spacer
+::: spacer 20px
 
 Seven public sources go into the calculator. We do not alter any published figure. Our work is connecting them.
 
@@ -112,9 +127,11 @@ Seven public sources go into the calculator. We do not alter any published figur
 
 **A check on the truckload formula: Department of Energy.** DOE publishes the weekly fuel surcharge matrix it uses for its own shipments. We use it only as a comparison.
 
+::: spacer 20px
+
 ## How we built it
 
-::: spacer
+::: spacer 20px
 
 ### Step 0: What the publishers do before we get the data
 
@@ -128,11 +145,15 @@ Carriers decide what to call fuel surcharge revenue and how to show it. Most of 
 
 BEA's tables give one average for all goods, but freight weighs very differently across them. For each dollar of output, food and beverages use about 6.5 cents of truck and rail freight; computers and electronics use under 1 cent. Heavy, low-value goods will feel a diesel increase more than the averages here suggest; light, high-value goods less.
 
+::: spacer 20px
+
 ### Step 1: Diesel price to truckload surcharge
 
 Truckload surcharges are charged per mile. The common formula takes the diesel price, subtracts a base price of $1.25, and divides by 6 miles per gallon. At $6.529 that is ($6.529 − $1.25) ÷ 6 = 88 cents a mile.
 
 We checked this formula against real results. Marten Transport reports both its truckload fuel surcharge revenue and its truckload miles every year. From 2007 to 2025, Marten collected between 91% and 115% of what the formula predicts for that year's average diesel price. DOE's own matrix, which uses a different rule, gives 81 cents a mile at $6.285, against the formula's 84 cents.
+
+::: spacer 20px
 
 ### Step 2: LTL and rail, what carriers actually collect
 
@@ -146,6 +167,8 @@ The fitted lines are: LTL surcharge as a percent of the base charge = −2.87 + 
 
 We use these fitted lines, not the published tables, because what carriers collect is what reaches shippers' costs.
 
+::: spacer 20px
+
 ### Step 3: Surcharge to the freight bill
 
 We hold the rest of the freight rate fixed, so the only thing that changes the bill is the fuel surcharge. For truckload we use a base rate of $2.50 a mile.
@@ -154,9 +177,13 @@ A truckload example: at $3.749, the surcharge is 42 cents a mile and the bill is
 
 An LTL example: at $3.749, carriers collect a surcharge of about 18.9% of the base charge; at $6.529, about 35.1%. A $400 shipment goes from $476 to $540, 13.6% more. Rail works the same way and rises 12.0%, though rail customers see it about two months later.
 
+::: spacer 20px
+
 ### Step 4: Weighting truckload and LTL
 
 LTL is 15.5% of for-hire trucking revenue in the 2022 Economic Census ($65.7 billion of $423.3 billion). It was 15.9% in 2017. So trucking is weighted 15.5% on the LTL formula and 84.5% on the truckload formula. Local and specialized trucking, such as tankers and flatbeds, use the truckload formula because they are mostly priced by the load or the mile.
+
+::: spacer 20px
 
 ### Step 5: Freight bill to prices
 
@@ -170,6 +197,8 @@ Groceries carry more freight than goods in general. Food is heavy, it is worth l
 
 Store prices come out as a range because it depends on how stores pass along the cost. If they add the higher freight cost dollar for dollar, shelf prices rise by the shelf-level share: 4.7% of a 15% freight increase is about 0.7%. If they keep the same percentage markup, shelf prices rise as much as their cost of goods did: about 1.1%.
 
+::: spacer 20px
+
 ### Step 6: The CPI
 
 The CPI weights goods and services differently from total consumer spending. Goods are 36.0% of the CPI-U and services 64.0%. So the CPI effect is 36.0% of the goods effect plus 64.0% of the services effect.
@@ -179,6 +208,8 @@ At the September 21 price: goods rise 0.71% to 1.07%, services 0.09%. Weighted b
 The two ends differ in what the store protects. Passing the cost along dollar for dollar adds the extra freight dollars to the price and leaves the store's profit per item unchanged, so its margin percentage slips. Keeping the same percentage markup raises the price by the same percent the store's cost rose, which protects the margin and collects a few cents more. Freight is 7.1% of what retailers pay for goods but 4.7% of the shelf price, because the shelf price also holds the store's markup. That gap is the difference between the two ends.
 
 Two things to know about that number. It is a one-time step in the price level, not a new ongoing rate. Once passed through, it would add about that much to 12-month inflation for a year, then drop out if diesel holds steady. And it counts only fuel's effect through freight. What people pay at the pump is part of the CPI too, but it is not included here.
+
+::: spacer 20px
 
 ### Step 7: The history chart and the carrier rings
 
@@ -195,19 +226,25 @@ Two carriers never report a surcharge amount, CSX and ArcBest, so they are not i
 
 One pattern on the chart is worth explaining. The truckload share fell from about 21% in 2012 to about 12% in 2025, at similar diesel prices. The surcharge itself did not shrink much. Carriers' base rates rose: Marten's non-fuel truckload revenue went from $1.72 a mile in 2012 to $2.37 in 2025, so the same surcharge became a smaller part of a bigger bill.
 
+::: spacer 20px
+
 ### Step 8: Checking the numbers
 
 For each of the 208 carrier-years, code confirms that the quoted passage appears in the filing word for word, that the dollar figure appears in the quote, that the revenue figure appears on a revenue line in the filing, and that the percentage is computed correctly. A separate script then recomputes every number on the calculator and on this page from the raw data, with its own code, and compares it with the calculator as it runs in a web browser: 204 checks, all passing. The build also confirms that the two published tariffs reproduce each carrier's own posted numbers.
 
+::: spacer 20px
+
 ## Updating
 
-::: spacer
+::: spacer 20px
 
 EIA publishes a new diesel price every Tuesday for the Monday before. Rebuilding the calculator is one command: it fetches the new price, recomputes everything, runs the checks and stops if anything fails. Nothing on the calculator is typed in by hand. When carriers file new quarterly or annual reports, we add them and they go through the same checks. The numbers on this page are fixed to the week of September 21, 2026; the calculator itself moves with the latest week.
 
+::: spacer 20px
+
 ## Honest notes and limitations
 
-::: spacer
+::: spacer 20px
 
 **This is illustrative.** Real contracts differ in base prices, steps, caps, rounding and which week's price applies. The calculator shows how a typical surcharge behaves, not what any one shipper pays.
 
@@ -235,73 +272,103 @@ EIA publishes a new diesel price every Tuesday for the Monday before. Rebuilding
 
 **Older diesel prices have no published error.** EIA publishes standard errors only for weeks since June 2022. The older sample was designed to keep the error within about 1%, about 4 cents at $4 diesel.
 
+::: spacer 20px
+
 ## Reproduce it yourself
 
-::: spacer
+::: spacer 20px
 
-The code, the data and the built calculator are at [github.com/Data4ThePeople/FreightSurcharge](https://github.com/Data4ThePeople/FreightSurcharge). You need Python and free API keys from EIA and the Census Bureau. The steps are the ones above; the statistics are averages, weighted sums and one straight-line fit per mode. If you rebuild it and get something different from us, we want to know. Tell us, and we will look.
+The code, the data and the built calculator are in [our GitHub repository](https://github.com/Data4ThePeople/FreightSurcharge). You need Python and free API keys from EIA and the Census Bureau. The steps are the ones above; the statistics are averages, weighted sums and one straight-line fit per mode. If you rebuild it and get something different from us, we want to know. Tell us, and we will look.
 
 ::: divider
 
 ## Common questions
 
-::: spacer
+::: spacer 20px
 
 ### What is a diesel fuel surcharge?
 
 It is an extra charge on a freight bill that rises and falls with the price of diesel. Most carriers tie it to EIA's weekly national average price. Truckload surcharges are usually charged per mile; LTL and rail surcharges are usually a percentage of the base charge.
 
+::: spacer 20px
+
 ### How is a truckload fuel surcharge calculated?
 
 A common formula is the EIA diesel price minus a base price, often $1.25, divided by an assumed fuel economy, often 6 miles per gallon. At $6.529 that is 88 cents a mile. Contracts differ in the base price and the miles per gallon.
+
+::: spacer 20px
 
 ### Why is the published surcharge so much higher than what carriers collect?
 
 Published tables are list prices. Large shippers negotiate their own fuel terms, the percentage applies only to part of the charge, and some freight moves under other programs. At $6.529, Old Dominion's published LTL table gives 55.8%, while LTL carriers collect about 35% of their base charges.
 
+::: spacer 20px
+
 ### How much do higher diesel prices raise inflation?
 
 Through freight alone, the rise from $3.749 to $6.529 diesel could add up to 0.44 percentage points to the CPI, if the whole increase is passed along. That is a one-time step in the price level, not a new ongoing rate. It does not include what people pay at the pump.
+
+::: spacer 20px
 
 ### How much do diesel prices add to grocery prices?
 
 More than to goods in general. Food is heavy, cheap by the pound and moves through more steps, so trucking and rail are about 9.6% of what groceries cost on the shelf, against 4.7% for goods overall. The rise from $3.749 to $6.529 diesel works out to about 1.5% to 1.7% on grocery prices, if the whole increase is passed along.
 
+::: spacer 20px
+
 ### What is the current fuel surcharge rate?
 
 It changes every week with the EIA diesel price. The calculator above always opens at the latest week. The numbers written on this page are fixed to the week of September 21, 2026, when diesel was $6.529 and the truckload surcharge worked out to 88 cents a mile.
+
+::: spacer 20px
 
 ### Is the fuel surcharge based on the DOE or the EIA price?
 
 They are the same number. The Energy Information Administration is part of the Department of Energy, so a contract that says "DOE national average diesel price" and one that says "EIA weekly retail diesel price" point to the same weekly figure.
 
+::: spacer 20px
+
 ### Who pays the fuel surcharge, the shipper or the carrier?
 
 The shipper pays it, usually as a separate line on the freight bill, and the carrier keeps it to cover fuel. It is meant to cover a cost, not to add profit.
+
+::: spacer 20px
 
 ### Does the fuel surcharge apply to the whole freight bill?
 
 No. In LTL and rail it is a percentage of the base charge, after any discount, and it does not apply to every accessorial charge. That is one reason carriers collect less than their published tables suggest.
 
+::: spacer 20px
+
 ### How long does it take for diesel prices to show up in consumer prices?
 
 Truckload and LTL surcharges move within a week or two of the EIA price. Rail runs about two months behind. Beyond the freight bill, the cost has to work through producers, wholesalers and stores, which takes months and is never complete.
+
+::: spacer 20px
 
 ### Why is the CPI effect a range?
 
 It depends on how stores pass along a higher freight cost. If they add it dollar for dollar, the CPI effect is about 0.31 points. If they keep their usual percentage markup, it is about 0.44 points.
 
+::: spacer 20px
+
 ### Why does rail react later than trucking?
 
 Railroads usually base the surcharge on the monthly average diesel price and bill it about two months later. Union Pacific's October 2026 surcharge, for example, is based on August's average.
+
+::: spacer 20px
 
 ### Why does fuel make up a smaller share of truckload bills than it used to?
 
 Carriers' base rates have risen. The surcharge per mile follows diesel about as it always has, but it is now added to a larger base, so it is a smaller share of the total.
 
+::: spacer 20px
+
 ### Is $6.529 a record diesel price?
 
 It is the highest weekly price in EIA's series, which began in March 1994, in dollars of the day. Adjusted for inflation it would rank differently; this page does not make that adjustment.
+
+::: spacer 20px
 
 ### How often is the calculator updated?
 
