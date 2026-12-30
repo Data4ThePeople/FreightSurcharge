@@ -2,9 +2,10 @@
 title: "$10 diesel? One Ohio analyst says it's possible."
 subtitle: Data 4 The People's diesel research covered by Ohio Capital Journal
 slug: ocj-ten-dollar-diesel
+prismic_id: asja4RIAAC4ASSpp
 date: 2026-10-09
 section: News & Media
-hero: images/ocj-ten-dollar-diesel-hero-1680x1080.png
+hero: images/v2/ocj-ten-dollar-diesel-hero-1680x1080.png
 hero_alt: "A truck stop sign along Interstate 70 in eastern Indiana, with Denny's and Flying J logos above a price board showing #2 diesel at $6.979 a gallon, against a gray sky. Photo by Marty Schladen, Ohio Capital Journal."
 meta_title: "$10 Diesel? Ohio Capital Journal Covers Our Research"
 description: Ohio Capital Journal reports on Data 4 The People's diesel research, including fuel surcharges, low diesel reserves, and the chance of $10 diesel in Ohio.
@@ -26,4 +27,8 @@ The article also covers why the diesel supply is under strain heading into winte
 
 Read the full story [here](https://ohiocapitaljournal.com/2026/10/07/10-diesel-one-ohio-analyst-says-its-possible/). There is no paywall.
 
-*Featured photo: a truck stop sign along Interstate 70 in eastern Indiana. Photo by Marty Schladen, [Ohio Capital Journal](https://ohiocapitaljournal.com). Used with permission.*
+::: spacer 20px
+
+::: blurb
+*Featured photo: a truck stop sign along Interstate 70 in eastern Indiana. Photo by Marty Schladen,* [Ohio Capital Journal](https://ohiocapitaljournal.com)*. Used with permission.*
+:::
